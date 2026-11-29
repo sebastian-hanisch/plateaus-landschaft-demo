@@ -1,7 +1,6 @@
 # Plateaus: wenn gleich gut nicht fertig heißt – Streamlit-Demo
 
-<!-- Nach dem Deploy direkt hierher den Live-Link setzen (Leerzeile davor und danach):
-**[→ Demo live ausprobieren](https://sebastianhanisch-plateaus-landschaft-demo.streamlit.app/)** -->
+**[→ Demo live ausprobieren](https://sebastianhanisch-plateaus-landschaft-demo.streamlit.app/)**
 
 Stück der Reihe **Landschaften, Einstellung und Vergleich** (Bereich Optimierung, Feld „Metaheuristiken und Suche“) in der „Konzepte“-Reihe für die Website „Sebastian Hanisch – Operations Research und Machine Learning“. Die Demo setzt an zwei Vorgängern an und hebt je eine ihrer Annahmen auf (beide Kanten sind Korrekturen einer Annahme): Das Stück über Rauigkeit nimmt an, dass jeder Zustand seinen eigenen Wert hat; das Stück über Einzugsgebiete nimmt an, dass jeder Start beim steilsten Abstieg zu genau einem lokalen Optimum gehört und dieses Optimum ein einzelner Zustand ist. Bei groben oder ganzzahligen Werten hängt der Endpunkt eines Abstiegs an der Gleichstandsregel, und ein „Optimum“ kann ein ganzes Plateau sein.
 
@@ -291,4 +290,4 @@ Gebaut mit Streamlit, Plotly und NumPy.
 
 ---
 
-Diese Demo ist Teil des Portfolios von [Sebastian Hanisch](https://sebastianhanisch.net) – Operations Research und Machine Learning ([Über mich](https://sebastianhanisch.net/ueber-mich.html)). Mehr zu den Demos: [Interaktive Demos](https://sebastianhanisch.net/demos.html).
+Diese Demo ist Teil des Portfolios von [Sebastian Hanisch](https://sebastianhanisch.net) – Operations Research und Machine Learning ([Über mich](https://sebastianhanisch.net/ueber-mich.html)). Mehr zur Reihe: [Landschaften: Rauigkeit bis Verfahrenswahl](https://sebastianhanisch.net/konzepte-landschaften-einstellung-vergleich.html).
