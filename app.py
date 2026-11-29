@@ -9,6 +9,11 @@ Lauffähig mit: streamlit run app.py
 
 import streamlit as st
 
+# ruff: noqa: E402  (die Hilfsimporte stehen absichtlich hinter dem ersten Aufruf von modul_frisch)
+import modul_frisch
+
+modul_frisch.aktualisieren(__file__)      # vor den Hilfsimporten: nach einem Update neu laden, bevor einzelne Namen importiert werden
+
 import pll_constants as C
 import pll_evaluation as ev
 import pll_landscape as L
@@ -17,9 +22,8 @@ import pll_messung as M
 import pll_presets as P
 import pll_scenario as S
 import pll_visualization as viz
-import modul_frisch
 
-modul_frisch.aktualisieren(__file__)      # geänderte Hilfsmodule nach einem Update neu laden (die Cloud behält sie sonst bis zum Neustart)
+modul_frisch.aktualisieren(__file__)      # zweiter Aufruf: Stand der eben erst geladenen Hilfsmodule merken
 
 st.set_page_config(page_title="Plateaus – Sebastian Hanisch", layout="wide")
 de = ev.de

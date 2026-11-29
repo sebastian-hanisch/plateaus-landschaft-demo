@@ -210,7 +210,7 @@ Abweichungen im Zuschnitt der App: acht statt sieben Presets (neu „Würfel: Se
 
 ## Tests
 
-161 Tests in 17 Dateien; Laufzeit rund 160 Sekunden mit zwei Prozessen (`pytest tests -n 2`), eine Messung unter Last.
+166 Tests in 17 Dateien; Laufzeit rund 160 Sekunden mit zwei Prozessen (`pytest tests -n 2`), eine Messung unter Last.
 
 - **Handbeispiele (9):** Würfel, Würfel ohne Nutzen (auch alle 6 305 Wertetabellen), Tour mit 7 Städten, Gleitkomma-Gleichheit, Summe von Kosinus; die erwarteten Werte stehen als Handrechnung im Test.
 - **Orakel (23):** Regeln gegen eine unabhängige Rekursion über alle Zufallsentscheidungen mit Brüchen (Seitwärtsgrenzen 0, 1, 3, 50), gegen eine Stichprobe einzelner Abstiege (Band von 4,5 Standardfehlern) und gegen eine Python-Schleife; Plateaus gegen `scipy.sparse.csgraph` und Union-Find; NK-Fitness und Tourlängen gegen die Basis; 2-opt-Nachbarn gegen Kantenmengen; kürzeste Tour gegen das Bellman-Held-Karp-Verfahren. Beim Bau zusätzlich 260 Zufallsinstanzen mit 3 120 Prüfungen ohne Fehler (nicht im Repo).
@@ -218,7 +218,7 @@ Abweichungen im Zuschnitt der App: acht statt sieben Presets (neu „Würfel: Se
 - **Randfälle (10):** alle Werte gleich, ein Bit, ein einzelner Zustand, genau ein Gleichstandspaar, mehrere globale Optima, Rauschen unter der Toleranz, Grenzen der Fahrzeuge, Eingabe der Würfelwerte.
 - **Zähltest (8):** Auswertungen am Würfel von Hand; die Budget-Läufe stimmen Lauf für Lauf mit einer Python-Schleife überein, die jede Auswertung einzeln zählt.
 - **Messreihen (9) und Claims (4):** Aufbau der Dateien, Neu-Rechnen einzelner Instanzen als Band, jede Zahl dieser README, Gegenprobe im zweiten Zufallsstrom.
-- **Verdikte (20), Presets (8), Layout (23), App (19), Texte (6), Footer (2), Laufzeit-Importe (1), Kopie-Test der Basis (4), Neuladen der Hilfsmodule (7).**
+- **Verdikte (20), Presets (8), Layout (23), App (19), Texte (6), Footer (2), Laufzeit-Importe (1), Kopie-Test der Basis (4), Neuladen der Hilfsmodule (12).**
 
 Keine Mutationstests. Die App ist im Browser mit allen acht Presets und der Live-Rechnung bei festem Budget durchgeklickt (keine Fehlermeldung, keine fehlerhafte Formel); einzelne Regler wurden im Browser nicht von Hand bewegt, das deckt nur AppTest ab.
 
